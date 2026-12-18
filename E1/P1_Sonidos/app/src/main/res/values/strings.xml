@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">E1 Botonera</string>
+
+    <!-- Efectos -->
+    <string name="titulo_efectos">Efectos · SoundPool</string>
+    <string name="efectos_cargando">Cargando efectos…</string>
+    <string name="efectos_listos">Efectos listos: %1$d/3</string>
+    <string name="beep">Beep</string>
+    <string name="boing">Boing</string>
+    <string name="tambor">Tambor</string>
+
+    <!-- Reto -->
+    <string name="velocidad_texto">Velocidad: %1$sx</string>
+    <string name="silencio">Silencio</string>
+
+    <!-- Música -->
+    <string name="titulo_musica">Música · MediaPlayer</string>
+    <string name="musica_inicial">Música: parada</string>
+    <string name="musica_estado">Música: %1$s</string>
+    <string name="play">Play</string>
+    <string name="pausa">Pausa</string>
+    <string name="volumen_texto">Volumen: %1$d%%</string>
+</resources>
